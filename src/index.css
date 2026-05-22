@@ -1,0 +1,93 @@
+body {
+  background: #f4f7fb;
+}
+
+[data-bs-theme="dark"] {
+  --bs-primary: #e8b923;
+  --bs-primary-rgb: 232, 185, 35;
+  --bs-primary-text-emphasis: #f5d04a;
+  --bs-primary-bg-subtle: #3d3520;
+  --bs-primary-border-subtle: #6b5c2a;
+  --bs-link-color: #f0c94a;
+  --bs-link-hover-color: #ffe066;
+}
+
+[data-bs-theme="dark"] body {
+  background: #212529;
+}
+
+[data-bs-theme="dark"] .btn-primary,
+[data-bs-theme="dark"] .btn-primary:hover,
+[data-bs-theme="dark"] .btn-primary:active,
+[data-bs-theme="dark"] .btn-primary:focus {
+  --bs-btn-color: #1a1a1a;
+  --bs-btn-hover-color: #1a1a1a;
+  --bs-btn-active-color: #1a1a1a;
+  --bs-btn-bg: #e8b923;
+  --bs-btn-border-color: #e8b923;
+  --bs-btn-hover-bg: #f5d04a;
+  --bs-btn-hover-border-color: #f5d04a;
+  --bs-btn-active-bg: #d4a81f;
+  --bs-btn-active-border-color: #d4a81f;
+}
+
+[data-bs-theme="dark"] .btn-outline-primary {
+  --bs-btn-color: #f0c94a;
+  --bs-btn-border-color: #e8b923;
+  --bs-btn-hover-color: #1a1a1a;
+  --bs-btn-hover-bg: #e8b923;
+  --bs-btn-hover-border-color: #e8b923;
+  --bs-btn-active-color: #1a1a1a;
+  --bs-btn-active-bg: #d4a81f;
+  --bs-btn-active-border-color: #d4a81f;
+}
+
+[data-bs-theme="dark"] .bg-primary {
+  --bs-bg-opacity: 1;
+  background-color: #e8b923 !important;
+}
+
+[data-bs-theme="dark"] .text-primary {
+  color: #f0c94a !important;
+}
+
+[data-bs-theme="dark"] .badge.bg-primary {
+  color: #1a1a1a;
+}
+
+[data-bs-theme="dark"] .navbar.bg-primary {
+  --bs-navbar-color: rgba(26, 26, 26, 0.9);
+  --bs-navbar-hover-color: #1a1a1a;
+  --bs-navbar-active-color: #1a1a1a;
+  --bs-navbar-brand-color: #1a1a1a;
+  --bs-navbar-brand-hover-color: #1a1a1a;
+  --bs-navbar-toggler-border-color: rgba(26, 26, 26, 0.4);
+}
+
+[data-bs-theme="dark"] .nav-tabs .nav-link.active {
+  color: #f0c94a;
+  border-color: #6b5c2a #6b5c2a #212529;
+}
+
+[data-bs-theme="dark"] .nav-tabs .nav-link:hover {
+  color: #ffe066;
+}
+
+.home-image {
+  width: 100%;
+  height: 100%;
+  min-height: 320px;
+  object-fit: cover;
+}
+
+.destination-card img {
+  height: 210px;
+  object-fit: cover;
+}
+
+.detail-image {
+  width: 100%;
+  height: 100%;
+  min-height: 360px;
+  object-fit: cover;
+}
